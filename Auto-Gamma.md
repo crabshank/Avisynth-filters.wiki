@@ -6,8 +6,7 @@ Upper and lower bounds of gamma values to search between (lower => brighter)
 
 tolerance:
 
-Number of decimal places of accuracy to use in calculation.
-
+Number of decimal places of accuracy to use in calculation
 linear:
 
 0 (default) - uses raw input RGB.
