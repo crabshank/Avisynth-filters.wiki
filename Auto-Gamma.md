@@ -7,3 +7,5 @@ crush:
 0 (default) - Take gamma-adjusted colour if lighter than the input.
 
 1 - Take gamma-adjusted colour if darker than the input.
+
+2 - Take all gamma-adjusted colours.
