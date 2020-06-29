@@ -1,5 +1,9 @@
 **Arguments**
 
+a & b:
+
+Upper and lower bounds of gamma values to search between (lower => brighter)
+
 tolerance:
 
 Number of decimal places of accuracy to use in calculation.
