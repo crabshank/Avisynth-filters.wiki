@@ -1,4 +1,9 @@
-linear:`br`
+linear:
 0 (default) - uses raw input RGB.
 1 - Uses sRGB -> linear RGB converted values.
 2 - Uses linear RGB - sRGB converted values.
+
+crush:
+0 (default) - Take gamma-adjusted colour if lighter than the input.
+
+1 - Take gamma-adjusted colour if darker than the input.
