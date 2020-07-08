@@ -7,13 +7,18 @@ Upper and lower bounds of gamma values to search between (lower => brighter)
 "tolerance":
 
 Number of decimal places of accuracy to use in calculation
+
 linear:
 
 0 (default) - uses raw input RGB.
 
 1 - Uses sRGB -> linear RGB converted values.
 
-2 - Uses linear RGB - sRGB converted values.
+2 - Uses linear RGB -> sRGB converted values.
+
+3 - Uses Rec.(2020/601/709) RGB -> linear RGB converted values.
+
+4 - Uses linear RGB -> Rec.(2020/601/709) RGB converted values.
 
 "crush":
 
