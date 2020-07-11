@@ -8,6 +8,7 @@ R/G/B:
 
 Set R, G and B as valid integers (0-255/0-65535) and it will use the xy value required to turn this specifed RGB colour grey, even if x and y are specified as well (so it takes precedence).
 
+
 mode:
 
 0 (Default) - sRGB
@@ -20,6 +21,7 @@ mode:
 
 4 - Rec. 2020
 
+
 Debug modes:
 
 0 - Off
@@ -30,11 +32,13 @@ Debug modes:
 
 3 - Outputs, in black, all pixels that have had at least a (debug_val)% reduction in saturation.
 
+
 "Rec2020":
  
 false (default) - Uses sRGB colourspace.
 
 true - Uses Rec. 2020 colourspace.
+
 
 "sixtyFour"
 
