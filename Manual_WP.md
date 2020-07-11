@@ -4,6 +4,18 @@ Change the white point of the frame. All the dependencies required to compile th
 
 Arguments:
 
+R/G/B:
+
+Set R, G and B as valid integers (0-255/0-65535) and it will use the xy value required to turn this specifed RGB colour grey, even if x and y are specified as well (so it takes precedence).
+
+mode:
+
+0 (Default) - sRGB
+1 - Rec. 601 NTSC
+2 - Rec. 601 PAL
+3 - Rec. 709
+4 - Rec. 2020
+
 Debug modes:
 
 0 - Off
