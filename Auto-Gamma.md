@@ -8,7 +8,19 @@ Upper and lower bounds of gamma values to search between (lower => brighter)
 
 Number of decimal places of accuracy to use in calculation
 
-linear:
+"mode":
+
+0 (Default) - sRGB
+
+1 - Rec. 601 NTSC
+
+2 - Rec. 601 PAL
+
+3 - Rec. 709
+
+4 - Rec. 2020
+
+"linear":
 
 0 (default) - uses raw input RGB.
 
@@ -27,12 +39,6 @@ linear:
 1 - Take gamma-adjusted colour if darker than the input.
 
 2 - Take all gamma-adjusted colours.
-
-"Rec2020":
- 
-false (default) - Uses sRGB colourspace.
-
-true - Uses Rec. 2020 colourspace.
 
 "sixtyFour"
 
