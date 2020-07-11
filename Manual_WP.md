@@ -11,9 +11,13 @@ Set R, G and B as valid integers (0-255/0-65535) and it will use the xy value re
 mode:
 
 0 (Default) - sRGB
+
 1 - Rec. 601 NTSC
+
 2 - Rec. 601 PAL
+
 3 - Rec. 709
+
 4 - Rec. 2020
 
 Debug modes:
