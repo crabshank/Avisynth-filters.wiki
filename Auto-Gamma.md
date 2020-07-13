@@ -26,6 +26,8 @@ Number of decimal places of accuracy to use in calculation
 
 7 - Orginal NTSC (47 CFR § 73.682 - TV transmission standards)
 
+8 - Rec. 601 D93 (Use for Japanese media)
+
 "linear":
 
 0 (default) - uses raw input RGB.
