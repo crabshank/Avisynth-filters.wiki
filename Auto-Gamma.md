@@ -20,6 +20,12 @@ Number of decimal places of accuracy to use in calculation
 
 4 - Rec. 2020
 
+5 - DCI-P3
+
+6 - Display P3
+
+7 - Orginal NTSC (47 CFR § 73.682 - TV transmission standards)
+
 "linear":
 
 0 (default) - uses raw input RGB.
@@ -31,6 +37,14 @@ Number of decimal places of accuracy to use in calculation
 3 - Uses Rec.(2020/601/709) RGB -> linear RGB converted values.
 
 4 - Uses linear RGB -> Rec.(2020/601/709) RGB converted values.
+
+5 - Uses gamma=2.2 -> linear RGB converted values.
+
+6 - Uses linear RGB -> gamma=2.2 converted values.
+
+7 - Uses gamma=2.6 -> linear RGB converted values.
+
+8 - Uses linear RGB -> gamma=2.6 converted values
 
 "crush":
 
