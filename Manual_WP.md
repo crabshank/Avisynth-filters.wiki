@@ -27,6 +27,8 @@ Set R, G and B as valid integers (0-255/0-65535) and it will use the xy value re
 
 7 - Orginal NTSC (47 CFR § 73.682 - TV transmission standards)
 
+8 - Rec. 601 D93 (Use for Japanese media)
+
 
 "debug":
 
