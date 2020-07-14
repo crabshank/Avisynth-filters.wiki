@@ -29,6 +29,9 @@ Set R, G and B as valid integers (0-255/0-65535) and it will use the xy value re
 
 8 - Rec. 601 D93 (Use for Japanese media)
 
+9 - Rec. 709 D93 (Some Japanese media may use this)
+
+10 - DCI-P3 (D60/ACES)
 
 "debug":
 
@@ -40,9 +43,12 @@ Set R, G and B as valid integers (0-255/0-65535) and it will use the xy value re
 
 3 - Outputs, in black, all pixels that have had at least a (debug_val)% reduction in saturation.
 
-
 "sixtyFour"
 
 N.B. It's not necessary to set this argument, because the plugin will automatically detect if RGB64 is used.
 
 true (not recommended) - Force 64-bit processing in plugin.
+
+"dst_x"/"dst_y":
+
+Set a target output white point for the output (other than D65)
