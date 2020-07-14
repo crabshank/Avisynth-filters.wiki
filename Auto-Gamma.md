@@ -28,6 +28,10 @@ Number of decimal places of accuracy to use in calculation
 
 8 - Rec. 601 D93 (Use for Japanese media)
 
+9 - Rec. 709 D93 (Some Japanese media may use this)
+
+10 -  DCI-P3 (D60/ACES)
+
 "linear":
 
 0 (default) - uses raw input RGB.
