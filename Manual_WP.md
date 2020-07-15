@@ -52,3 +52,15 @@ true (not recommended) - Force 64-bit processing in plugin.
 "dst_x"/"dst_y":
 
 Set a target output white point for the output (other than D65)
+
+"auto_WP":
+
+Attempts to find the ideal pixel in the frame for the white point.
+
+"file":
+
+Enter the path to the file which you would like to write the debug data for auto_WP mode (e.g. "C:\vid_WP.txt").
+
+"log_id":
+
+On each line of the debug file will be written: "**log_id**: **R**, **G**, **B** - **Frame number**"
