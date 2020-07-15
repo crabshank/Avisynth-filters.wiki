@@ -63,4 +63,8 @@ Enter the path to the file which you would like to write the debug data for auto
 
 "log_id":
 
-On each line of the debug file will be written: "**log_id**: **R**, **G**, **B** - **Frame number**"
+On each line of the debug file will be written: "**log_id**: **R**, **G**, **B** - **Frame number**". N.B. the RGB values are the input to the plugin.
+
+"overwrite":
+
+By default (true), the debug file will be overwitten if a file with the same name already exists every time the plugin is loaded; setting this to false will append to the file if it already exists. 
