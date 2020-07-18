@@ -23,3 +23,14 @@
 N.B. It's not necessary to set this argument, because the plugin will automatically detect if RGB64 is used.
 
 true (not recommended) - Force 64-bit processing in plugin.
+
+
+## N.B.:
+
+Input.Linear_Gamma(linear=3).BicubicResize(1440,1080,b=-1.45, c=1.19).Linear_Gamma(linear=4)
+
+or
+
+Input.Linear_Gamma(linear=3).BicubicResize(1440,1080,b=-1.45, c=1.19).Auto_Gamma(b=...,mode=...)
+
+are good lines for a sharp upscale (assuming Rec. gamma).
