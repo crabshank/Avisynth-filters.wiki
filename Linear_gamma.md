@@ -1,0 +1,25 @@
+**Arguments**
+
+"linear":
+
+1 - sRGB -> linear RGB
+
+2 - linear RGB -> sRGB
+
+3 - Rec.(2020/601/709) RGB -> linear RGB
+
+4 - linear RGB -> Rec.(2020/601/709) RGB
+
+5 - gamma=2.2 -> linear RGB
+
+6 - linear RGB -> gamma=2.2
+
+7 - gamma=2.6 -> linear RGB
+
+8 - linear RGB -> gamma=2.6
+
+"sixtyFour"
+
+N.B. It's not necessary to set this argument, because the plugin will automatically detect if RGB64 is used.
+
+true (not recommended) - Force 64-bit processing in plugin.
