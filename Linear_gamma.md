@@ -2,7 +2,7 @@
 
 "linear":
 
-1 - sRGB -> linear RGB
+1 (default) - sRGB -> linear RGB
 
 2 - linear RGB -> sRGB
 
