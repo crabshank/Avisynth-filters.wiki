@@ -2,21 +2,21 @@
 
 "linear":
 
-1 (default) - linear RGB -> sRGB
+1 (default) -  sRGB -> linear RGB
 
-2 -  sRGB -> linear RGB
+2 - linear RGB -> sRGB
 
-3 - linear RGB -> Rec.(2020/601/709) RGB
+3 - Rec.(2020/601/709) RGB -> linear RGB
 
-4 - Rec.(2020/601/709) RGB -> linear RGB
+4 - linear RGB -> Rec.(2020/601/709) RGB
 
-5 - linear RGB -> gamma=2.2
+5 - gamma=2.2 -> linear RGB
 
-6 - gamma=2.2 -> linear RGB
+6 - linear RGB -> gamma=2.2
 
-7 - linear RGB -> gamma=2.6
+7 - gamma=2.6 -> linear RGB
 
-8 - gamma=2.6 -> linear RGB
+8 - linear RGB -> gamma=2.6
 
 "sixtyFour"
 
