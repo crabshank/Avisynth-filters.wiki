@@ -27,10 +27,10 @@ true (not recommended) - Force 64-bit processing in plugin.
 
 ## N.B.:
 
-Input.Linear_Gamma(linear=4).BicubicResize(1440,1080,b=0.54,c=0.26).Linear_Gamma(linear=3)
+Input.Linear_Gamma(linear=4).BicubicResize(680,510,b=0.54,c=0.26).Linear_Gamma(linear=3)
 
 or
 
-Input.Linear_Gamma(linear=4)..BicubicResize(1440,1080,b=0.54,c=0.26).Auto_Gamma(b=...,mode=...)
+Input.Linear_Gamma(linear=4).BicubicResize(680,510,b=0.54,c=0.26).Auto_Gamma(b=...,mode=...)
 
-are good lines for a sharp upscale (assuming Rec. gamma).
+are good lines for a 720x480 (DVD) to 4:3 rescale.
