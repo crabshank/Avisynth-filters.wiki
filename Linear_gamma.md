@@ -27,10 +27,10 @@ true (not recommended) - Force 64-bit processing in plugin.
 
 ## N.B.:
 
-Input.Linear_Gamma(linear=3).BicubicResize(1440,1080,b=-0.671, c=0.563).Linear_Gamma(linear=4)
+Input.Linear_Gamma(linear=3).BicubicResize(1440,1080, b=-0.55, c=0.54).Linear_Gamma(linear=4)
 
 or
 
-Input.Linear_Gamma(linear=3).BicubicResize(1440,1080,b=-0.671, c=0.563).Auto_Gamma(b=...,mode=...)
+Input.Linear_Gamma(linear=3).BicubicResize(1440,1080, b=-0.55, c=0.54).Auto_Gamma(b=...,mode=...)
 
 are good lines for a sharp upscale (assuming Rec. gamma).
