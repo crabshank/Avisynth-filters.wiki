@@ -1,6 +1,6 @@
-### Side by side (split-screen)
+### Split-screen
 
-function side_by_side(clip c1, clip c2, bool flip){
+function split_screen(clip c1, clip c2, bool flip){
 
 w1=c1.Width
 
@@ -28,4 +28,4 @@ return StackHorizontal(c1.crop(0,0,h1l,0),c2.crop(h2r,0,0,0))
 
 e.g.
 
-side_by_side(Input,Input1,false)
+split_screen(Input,Input1,false)
