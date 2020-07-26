@@ -40,3 +40,9 @@ or
 Input.Linear_Gamma(linear=4).BicubicResize(680,510,b=0.12,c=-0.14).Auto_Gamma(b=...,mode=...,linear=3)
 
 are good lines for a 720x480 (DVD) to 4:3 rescale.
+
+### N.N.B
+
+Scale(...,4,1) 
+
+which basically converts the Rec. gamma to sRGB gamma yields a nice result too. 
