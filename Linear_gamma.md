@@ -29,7 +29,7 @@ true (not recommended) - Force 64-bit processing in plugin.
 
 function Scale(clip c,int w, int h, int lin1, int lin2){
 
-return c.Linear_Gamma(linear=lin1).LanczosResize(940,944,taps=1).Linear_Gamma(linear=lin2)
+return c.Linear_Gamma(linear=lin1).LanczosResize(w,h,taps=1).Linear_Gamma(linear=lin2)
 
 }
 
