@@ -25,7 +25,7 @@ N.B. It's not necessary to set this argument, because the plugin will automatica
 true (not recommended) - Force 64-bit processing in plugin.
 
 
-## N.B.:
+## N.B.
 
 function Scale(clip c,int w, int h, int lin1, int lin2){
 
