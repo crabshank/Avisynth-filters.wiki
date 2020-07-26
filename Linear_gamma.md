@@ -29,7 +29,7 @@ true (not recommended) - Force 64-bit processing in plugin.
 
 function Scale(clip c,int w, int h, int lin1, int lin2){
 
-return c.Linear_Gamma(linear=lin1).BicubicResize(w,h,b=0.54,c=0.26).Linear_Gamma(linear=lin2)
+return c.Linear_Gamma(linear=lin1).BicubicResize(w,h,b=0.12,c=-0.14).Linear_Gamma(linear=lin2)
 
 }
 
@@ -37,6 +37,6 @@ Scale(Input,680,510,4,3)
 
 or
 
-Input.Linear_Gamma(linear=4).BicubicResize(680,510,b=0.54,c=0.26).Auto_Gamma(b=...,mode=...)
+Input.Linear_Gamma(linear=4).BicubicResize(680,510,b=0.12,c=-0.14).Auto_Gamma(b=...,mode=...,linear=3)
 
 are good lines for a 720x480 (DVD) to 4:3 rescale.
