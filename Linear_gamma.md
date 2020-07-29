@@ -27,22 +27,37 @@ true (not recommended) - Force 64-bit processing in plugin.
 
 ## N.B.
 
-function Scale(clip c,int w, int h, int lin1, int lin2){
+You can use [PointSize](http://avisynth.nl/index.php/PointSize) (by `Orum) 
 
-return c.Linear_Gamma(linear=lin1).LanczosResize(w,h,taps=1).Linear_Gamma(linear=lin2)
+LoadPlugin("...\PointSize_x64.dll")
+
+function Scale_scalex(clip c, int scle,int w, int h, int lin1, int lin2){
+
+    return c.Linear_Gamma(linear=lin1).scalex(scale=scle).GaussResize(w,h,p=100).Linear_Gamma(linear=lin2)
 
 }
 
-Scale(Input,680,510,4,3)
+function Scale_xBRZ(clip c, int scle,int w, int h, int lin1, int lin2){
 
-or
+    return c.Linear_Gamma(linear=lin1).xBRZ(scale=scle,EqColorTol =1,DomDirThresh=6.2,SteepDirThresh=2.3).GaussResize(w,h,p=100).Linear_Gamma(linear=lin2)
 
-Input.Linear_Gamma(linear=4).LanczosResize(680,510,taps=1).Auto_Gamma(b=...,mode=...,linear=3)
+}    
 
-are good lines for a 720x480 (DVD) to 4:3 rescale.
+
+e.g
+
+Scale_scalex(Input,2,680,510,4,3)
+
+or you can replace the second Linear_Gamma(linear=...) with Auto_Gamma(...).
+
+"Supported "scale" values for various filters (inclusive):
+scalex(): 2 to 3
+xBRZ(): 2 to 6"
+
+Scale_xBRZ is probably more suitable for bigger upscales, but Scale_scalex gives a better result.
 
 ### N.N.B
 
-Scale(...,4,1) 
+Scale_...(...,4,1) 
 
 which basically converts the Rec. gamma to sRGB gamma yields a nice result too. 
