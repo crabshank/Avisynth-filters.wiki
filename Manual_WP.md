@@ -33,6 +33,8 @@ Set R, G and B as valid integers (0-255/0-65535) and it will use the xy value re
 
 10 - DCI-P3 (D60/ACES)
 
+11 - Rec. 2100/2020 Hybrid Log-Gamma
+
 "debug":
 
 0 - Off
@@ -68,3 +70,7 @@ On each line of the debug file will be written: "**log_id**: **R**, **G**, **B**
 "overwrite":
 
 By default (true), the debug file will be overwitten if a file with the same name already exists every time the plugin is loaded; setting this to false will append to the file if it already exists. 
+
+"linear":
+
+Takes linear RGB as input and outputs linear RGB.
