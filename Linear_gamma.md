@@ -18,6 +18,10 @@
 
 8 - linear RGB -> gamma=2.6
 
+9 - Hybrid Log-Gamma -> linear RGB
+
+10 - linear RGB -> Hybrid Log-Gamma
+
 "sixtyFour"
 
 N.B. It's not necessary to set this argument, because the plugin will automatically detect if RGB64 is used.
