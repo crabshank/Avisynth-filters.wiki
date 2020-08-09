@@ -32,6 +32,8 @@ Number of decimal places of accuracy to use in calculation
 
 10 -  DCI-P3 (D60/ACES)
 
+11 - Rec. 2100/2020 Hybrid Log-Gamma
+
 "linear":
 
 0 (default) - uses raw input RGB.
@@ -51,6 +53,10 @@ Number of decimal places of accuracy to use in calculation
 7 - Uses gamma=2.6 -> linear RGB converted values.
 
 8 - Uses linear RGB -> gamma=2.6 converted values
+
+9 - Hybrid Log-Gamma -> linear RGB
+
+10 - linear RGB -> Hybrid Log-Gamma
 
 "crush":
 
