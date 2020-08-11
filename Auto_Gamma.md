@@ -38,25 +38,25 @@ Number of decimal places of accuracy to use in calculation
 
 0 (default) - uses raw input RGB.
 
-1 - Uses sRGB -> linear RGB converted values.
+1 - Uses linear RGB -> sRGB converted values.
 
-2 - Uses linear RGB -> sRGB converted values.
+2 - Uses sRGB -> linear RGB converted values.
 
-3 - Uses Rec.(2020/601/709) RGB -> linear RGB converted values.
+3 - Uses linear RGB -> Rec.(2020/601/709) RGB converted values.
 
-4 - Uses linear RGB -> Rec.(2020/601/709) RGB converted values.
+4 - Uses Rec.(2020/601/709) RGB -> linear RGB converted values.
 
-5 - Uses gamma=2.2 -> linear RGB converted values.
+5 - Uses linear RGB -> gamma=2.2 converted values.
 
-6 - Uses linear RGB -> gamma=2.2 converted values.
+6 - Uses gamma=2.2 -> linear RGB converted values.
 
-7 - Uses gamma=2.6 -> linear RGB converted values.
+7 - Uses linear RGB -> gamma=2.6 converted values
 
-8 - Uses linear RGB -> gamma=2.6 converted values
+8 - Uses gamma=2.6 -> linear RGB converted values.
 
-9 - Hybrid Log-Gamma -> linear RGB
+9 - linear RGB -> Hybrid Log-Gamma
 
-10 - linear RGB -> Hybrid Log-Gamma
+10 - Hybrid Log-Gamma -> linear RGB
 
 "crush":
 
