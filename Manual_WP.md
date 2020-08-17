@@ -74,3 +74,25 @@ By default (true), the debug file will be overwitten if a file with the same nam
 "linear":
 
 Takes linear RGB as input and outputs linear RGB.
+
+"edits":
+
+e.g.
+
+"""
+
+{255,240,240,0,3133}
+
+{218, 194, 204,3134,5215}
+
+{228, 216, 229,5216,7305}
+
+{224, 197, 206,7306,7796}
+
+{222, 206, 227,7797,0}
+
+"""
+
+{R,G,B,start,end}
+
+= trim(start, end).Manual_WP(R=R, G=G, B=B, ...)
