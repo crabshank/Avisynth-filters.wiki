@@ -79,7 +79,7 @@ Takes linear RGB as input and outputs linear RGB.
 
 e.g.
 
-"""
+s="""
 
 {255,240,240,0,3133}
 
@@ -95,4 +95,8 @@ e.g.
 
 {R,G,B,start,end}
 
-= trim(start, end).Manual_WP(R=R, G=G, B=B, ...)
+= trim(start, end).Manual_WP(R=R, G=G, B=B, ..., edits=s)
+
+"ed_off":
+
+e.g. **ed_off=-1**: use the RGB values from the previous (current-1) {R,G,B,start,end}, from the edits' string.
