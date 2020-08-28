@@ -37,15 +37,15 @@ LoadPlugin("...\PointSize_x64.dll")
 
 function Scale_scalex(clip c, int scle,int w, int h, int lin1, int lin2){
 
-    return c.Linear_Gamma(linear=lin1).scalex(scale=scle).GaussResize(w,h,p=100).Linear_Gamma(linear=lin2)
+return c.Linear_Gamma(linear=lin1).scalex(scale=scle).GaussResize(w,h,p=100).Linear_Gamma(linear=lin2)
 
 }
 
 function Scale_xBRZ(clip c, int scle,int w, int h, int lin1, int lin2){
 
-    return c.Linear_Gamma(linear=lin1).xBRZ(scale=scle,EqColorTol =1,DomDirThresh=6.2,SteepDirThresh=2.3).GaussResize(w,h,p=100).Linear_Gamma(linear=lin2)
+return c.Linear_Gamma(linear=lin1).xBRZ(scale=scle,EqColorTol =1,DomDirThresh=6.2,SteepDirThresh=2.3).GaussResize(w,h,p=100).Linear_Gamma(linear=lin2)
 
-}    
+}
 
 
 e.g
