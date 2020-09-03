@@ -94,6 +94,8 @@ s="""
 
 N.B. All characters except: "{","0-9",".","," and "}"; are removed from the input string.
 
+N.N.B. The maximum number of edits in one string is defined as "MAX_PATH" in Windows (260 usually).
+
 ### "ed_off":
 
 e.g. **ed_off=-1**: use the RGB values from the previous (current-1) {R,G,B,start,end}, from the edits' string.
