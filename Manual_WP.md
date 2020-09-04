@@ -46,9 +46,9 @@ Set R, G and B as valid integers (0-255/0-65535) and it will use the xy value re
 
 4 - Outputs:
 
-Saturation decreased: Hues from 157.5° (min) to 240° (max)
+Saturation decreased: Hues from 157.5° (min) to 240° (max) (Cyan -> Blue)
 
-Saturation increased: Hues from 307.5° (min) to 7.5° (max)
+Saturation increased: Hues from 307.5° (min) to 7.5° (max) (Magenta -> Orange)
 
 Value (HSV): 1-debug_val
 
