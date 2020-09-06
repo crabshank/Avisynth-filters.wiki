@@ -83,3 +83,20 @@ c=StackHorizontal(clip.trim(base+4,base+4).Subtitle(String(base+4),size = s),Sta
 return StackVertical(a,StackVertical(b,c))
 
 }
+
+### function scriptclipRange(clip clip, int start, int end, string script){
+
+clip
+
+s="""if((current_frame>="""+string(start)+""")&&((current_frame<="""+string(end)+"""))||"""+string(end)+"""==0){"""+script+"""}"""
+
+return Scriptclip(s)
+
+}
+
+
+e.g. 
+
+s="""Subtitle("Hi")"""
+
+scriptclipRange(Input, 0, 500,  s)
