@@ -100,7 +100,7 @@ s="""
 
 = trim(start, end).Manual_WP(R=R, G=G, B=B, x=x, y=y, ..., edits=s)
 
-N.B. All characters except: "{","0-9",".","," and "}"; are removed from the input string.
+N.B. All characters except: "{",", "-", "0-9", ".", "," and "}"; are removed from the input string.
 
 N.N.B. The maximum number of edits in one string is defined as "MAX_PATH" in Windows (260 usually).
 
