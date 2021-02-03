@@ -1,6 +1,6 @@
 ### Colour isolate
 
-LoadPlugin(cd+"\plugins\AviSynthShader-1.6.5\Shader-x64.dll")
+LoadPlugin("...\Shader-x64.dll")
 
 function isolateColours(clip clip, float from, float to){
 
