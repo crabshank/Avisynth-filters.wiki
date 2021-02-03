@@ -68,7 +68,7 @@ c12=ExecuteShader(last,clip).Subtitle(string("Reddish pink"),text_color=color_bl
 
 clip.Shader("Colour isolate_avisynth.hlsl",Param2="13,0,0,0.50f", Param3=g)
 
-c13=ExecuteShader(last,clip).Subtitle(string("Custom: ")+string(from)+string("° - ")+string(to)+string("°"),text_color=color_red, size=floor(s*0.65))
+c13=ExecuteShader(last,clip).Subtitle(string("Custom: ")+string(from)+string("° - ")+string(to)+string("°"),text_color=color_red, size=floor(s*0.69))
 
 r3=StackHorizontal(c10,StackHorizontal(c11,StackHorizontal(c12,StackHorizontal(c0,c13))))
 
