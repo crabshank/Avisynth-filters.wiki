@@ -1,4 +1,4 @@
-### Colour isolate
+### Colour isolate (requires [this shader](https://github.com/crabshank/HLSL-Reshade-colour-remappers/blob/main/Colour%20isolate_avisynth.hlsl))
 
 LoadPlugin("...\Shader-x64.dll")
 
