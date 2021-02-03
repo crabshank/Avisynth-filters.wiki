@@ -3,42 +3,79 @@
 LoadPlugin(cd+"\plugins\AviSynthShader-1.6.5\Shader-x64.dll")
 
 function isolateColours(clip clip, float from, float to){
+
 s=70
+
 w=clip.Width
+
 g=string(from)+string(",")+string(to)+string("f")
+
 clip.Shader("Colour isolate_avisynth.hlsl",Param2="0,0,0,0.50f")
+
 c0=ExecuteShader(last,clip).Subtitle(string("Greyscale"),text_color=color_yellow, size=s)
+
 clip.Shader("Colour isolate_avisynth.hlsl",Param2="1,0,0,0.50f")
+
 c1=ExecuteShader(last,clip).Subtitle(string("Red"),text_color=color_black, size=s)
+
 clip.Shader("Colour isolate_avisynth.hlsl",Param2="2,0,0,0.50f")
+
 c2=ExecuteShader(last,clip).Subtitle(string("Orange/Brown"),text_color=color_black, size=s)
+
 clip.Shader("Colour isolate_avisynth.hlsl",Param2="3,0,0,0.50f")
+
 c3=ExecuteShader(last,clip).Subtitle(string("Yellow"),text_color=color_black, size=s)
+
 clip.Shader("Colour isolate_avisynth.hlsl",Param2="4,0,0,0.50f")
+
 c4=ExecuteShader(last,clip).Subtitle(string("Chartreuse/Lime"),text_color=color_black, size=s)
+
 r1=StackHorizontal(clip,StackHorizontal(c1,StackHorizontal(c2,StackHorizontal(c3,c4))))
+
 clip.Shader("Colour isolate_avisynth.hlsl",Param2="5,0,0,0.50f")
+
 c5=ExecuteShader(last,clip).Subtitle(string("Green"),text_color=color_black, size=s)
+
 clip.Shader("Colour isolate_avisynth.hlsl",Param2="6,0,0,0.50f")
+
 c6=ExecuteShader(last,clip).Subtitle(string("Spring green"),text_color=color_black, size=s)
+
 clip.Shader("Colour isolate_avisynth.hlsl",Param2="7,0,0,0.50f")
+
 c7=ExecuteShader(last,clip).Subtitle(string("Cyan"),text_color=color_black, size=s)
+
 clip.Shader("Colour isolate_avisynth.hlsl",Param2="8,0,0,0.50f")
+
 c8=ExecuteShader(last,clip).Subtitle(string("Azure / sky blue"),text_color=color_black, size=s)
+
 clip.Shader("Colour isolate_avisynth.hlsl",Param2="9,0,0,0.50f")
+
 c9=ExecuteShader(last,clip).Subtitle(string("Blue"),text_color=color_black, size=s)
+
 r2=StackHorizontal(c5,StackHorizontal(c6,StackHorizontal(c7,StackHorizontal(c8,c9))))
+
 clip.Shader("Colour isolate_avisynth.hlsl",Param2="10,0,0,0.50f")
+
 c10=ExecuteShader(last,clip).Subtitle(string("Violet/purple"),text_color=color_black, size=s)
+
 clip.Shader("Colour isolate_avisynth.hlsl",Param2="11,0,0,0.50f")
+
 c11=ExecuteShader(last,clip).Subtitle(string("Magenta/Pink"),text_color=color_black, size=s)
+
 clip.Shader("Colour isolate_avisynth.hlsl",Param2="12,0,0,0.50f")
+
 c12=ExecuteShader(last,clip).Subtitle(string("Reddish pink"),text_color=color_black, size=s)
+
 clip.Shader("Colour isolate_avisynth.hlsl",Param2="13,0,0,0.50f", Param3=g)
-c13=ExecuteShader(last,clip).Subtitle(string("Custom: ")+string(from)+string("° - ")+string(to)+string("°"),text_color=color_red, size=round(s*0.65))
+
+c13=ExecuteShader(last,clip).Subtitle(string("Custom: ")+string(from)+string("° - ")+string(to)+string("°"),text_color=color_red, size=floor(s*0.65))
+
 r3=StackHorizontal(c10,StackHorizontal(c11,StackHorizontal(c12,StackHorizontal(c0,c13))))
+
 out=StackVertical(r1,StackVertical(r2,r3))
+
 return out.PointResize(round(clip.Height*2.5),clip.Height)
+
 }
 
 e.g. isolateColours(Input,307.5, 7.5)
