@@ -106,6 +106,29 @@ return StackVertical(a,StackVertical(b,c))
 }
 ```
 
+e.g.
+```
+Input
+global w0=Input.Width
+global h0=Input.Height
+out=Input.Scriptclip(function[](clip c) {
+PointResize(framesAroundTop(current_frame),w0,h0) 
+}, After_Frame=True)
+out
+```
+or
+
+```
+Input
+global w0=Input.Width
+global h0=Input.Height
+SSS="""
+PointResize(framesAroundTop(current_frame),w0,h0) 
+"""
+out=Input.Scriptclip(SSS, After_Frame=True)
+out
+```
+
 ### Apply script to range of frames:
 ```
 function scriptclipRange(clip clip, int start, int end, string script){
