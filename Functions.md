@@ -143,3 +143,34 @@ s="""Subtitle("Hi")"""
 
 scriptclipRange(Input, 0, 500,  s)
 ```
+
+### Focus on specified frame
+
+```
+function focusOnFrame(clip clip, int cf,int fc){
+if(fc==0){
+return clip
+}else{
+cf=(cf>framecount(clip))?framecount(clip):cf
+cf=(cf<0)?0:cf
+return clip.trim(cf,cf).subtitle(string(cf))
+}
+}
+
+```
+
+e.g.
+```
+Input=...
+
+#focusser = 0/1 => off/on
+global focusser = 0
+global focus_frame = 20
+
+out=focusOnFrame(Input,focus_frame,focusser)
+out
+```
+
+```
+N.B. You should use [Jump to selected frame(_no refresh).py](https://github.com/crabshank/Avisynth-filters/tree/master/AvsPmod%20macros) and assign the macro(s) to keyboard shortcuts; then you can just set 'focusser' back to 0, double click on ypur 'focus_frame' value and press the key you assigned it to and it will jump back to that frame in the full video.
+```
