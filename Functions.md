@@ -172,4 +172,3 @@ out
 ```
 
 N.B. You should use [Jump to selected frame(_no refresh).py](https://github.com/crabshank/Avisynth-filters/tree/master/AvsPmod%20macros) and assign the macro(s) to keyboard shortcuts; then you can just set 'focusser' back to 0, double click on ypur 'focus_frame' value and press the key you assigned it to and it will jump back to that frame in the full video.
-
