@@ -147,13 +147,13 @@ scriptclipRange(Input, 0, 500,  s)
 ### Focus on specified frame
 
 ```
-function focusOnFrame(clip clip, int cf,int fc){
+function focusOnFrame(clip clip, int ff,int fc){
 if(fc==0){
 return clip
 }else{
-cf=(cf>framecount(clip))?framecount(clip):cf
-cf=(cf<0)?0:cf
-return clip.trim(cf,cf).subtitle(string(cf))
+ff=(ff>framecount(clip))?framecount(clip):ff
+ff=(ff<0)?0:ff
+return clip.trim(ff,ff)
 }
 }
 
