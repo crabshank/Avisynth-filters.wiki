@@ -54,6 +54,14 @@ Saturation increased: Hues from 307.5° (min) to 7.5° (max) (Magenta -> Orange)
 
 Value (HSV): 1-debug_val
 
+5 - Outputs, if there is an input 'edits' string:
+
+If the range containing the current frame uses an RGB value, it will display that colour on the screen.
+
+If the range containing the current frame uses an xy coordinate, it will display (x or y)*(255 or 65535) on the left and right of the screen respectively.
+
+If there is no input 'edits' string, it will display the unadjusted input image.
+
 ### "sixtyFour"
 
 N.B. It's not necessary to set this argument, because the plugin will automatically detect if RGB64 is used.
