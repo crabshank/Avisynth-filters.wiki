@@ -71,3 +71,7 @@ Number of decimal places of accuracy to use in calculation
 N.B. It's not necessary to set this argument, because the plugin will automatically detect if RGB64 is used.
 
 true (not recommended) - Force 64-bit processing in plugin.
+
+## N.B.
+
+This plugin should be the last that you use, as it makes irreversible changes to the gamma (as it gives each frame a custom gamma function)
