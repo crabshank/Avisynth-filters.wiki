@@ -166,6 +166,7 @@ Input=...
 #focusser = 0/1 => off/on
 global focusser = 0
 global focus_frame = 20
+#global last_bk = 19
 
 out=focusOnFrame(Input,focus_frame,focusser)
 out
