@@ -62,6 +62,10 @@ If the range containing the current frame uses an xy coordinate, it will display
 
 If there is no input 'edits' string, it will display the unadjusted input image.
 
+6 - Outputs the original input pixel colour if the adjusted pixel colour has a saturation <= debug_val.
+
+N.B. This was added to find an RGB triplet for a white point set in xy using the wrong mode.
+
 ### "sixtyFour"
 
 N.B. It's not necessary to set this argument, because the plugin will automatically detect if RGB64 is used.
