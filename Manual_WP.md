@@ -2,7 +2,7 @@ N.B. For speed use "White Point Avisynth.hlsl" (https://github.com/crabshank/HLS
 
 N.N.B To easily get RGB values to use as arguments for this function I use [this colour picker .exe](https://github.com/crabshank/HLSL-Reshade-colour-remappers/blob/main/rgb_for_white_point.exe), or you can compile it from [source](https://github.com/crabshank/HLSL-Reshade-colour-remappers/blob/main/RGB_For_White_Point.c).
 
-Change the white point of the frame. All the dependencies required to compile this can be found in Auto White Point's folder.
+Change the white point of the frame. All the dependencies required to compile this can be found in C_Auto_Gamma_x64.
 
 Arguments:
 
