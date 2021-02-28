@@ -1,6 +1,6 @@
 **Arguments**
 
-"linear":
+### "linear":
 
 1 (default) - sRGB -> linear RGB
 
@@ -26,7 +26,12 @@
 
 12 - linear RGB -> gamma=2.4
 
-"sixtyFour"
+### "approx"
+
+(Default) true - Uses an approxmation of pow() (~3.5x faster)
+         false - Uses pow()
+
+### "sixtyFour"
 
 N.B. It's not necessary to set this argument, because the plugin will automatically detect if RGB64 is used.
 
