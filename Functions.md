@@ -173,3 +173,47 @@ out
 ```
 
 N.B. You should use [(De)focus.py](https://github.com/crabshank/Avisynth-filters/tree/master/AvsPmod%20macros) and assign the macro(s) to keyboard shortcuts; then you can just press the key you assigned it to, and it will jump back to that frame in the full video or focus on the current frame.
+
+### replaceWP
+
+```
+global dbg=2
+global dbgv=0.015
+function replaceWP(clip clip, clip clipWP,int baseF, string WPs,int stF, int edF, int ed_offst){
+sbc=clip.trim(stF,edF)
+sbc=sbc.Manual_WP(mode=8, debug=dbg, debug_val=dbgv,linear=false, edits=WPs, ed_off=ed_offst, ed_base=baseF)
+return clipWP.trim(0,stF-1)++sbc++clipWP.trim(edF+1,0)
+}
+...
+
+WP=Input.Manual_WP(mode=8, debug=dbg, debug_val=dbgv,linear=false,edits=c0)
+WP=replaceWP(Input, WP, 6962, c0, 6962, 6963,-2)
+WP=replaceWP(Input, WP, 6965, c0, 6965, 6980,-5)
+...
+StackHorizontal(WP,Input)
+```
+
+Arguments:
+
+clip - Unadjusted input clip.
+
+clipWP - Input clip adjusted with Manual_WP.
+
+baseF - Use the white point specified in the edits braces for this frame number.
+
+WPs - edits string.
+
+stF - first frame of the range to have its white point replaced.
+
+edF - last frame of the range to have its white point replaced.
+
+ed_offst - e.g. -2 => use the brace before the previous one to the one specified for baseF in the edits string.
+
+N.B. Do not allow overlapping frame ranges, e.g.:
+
+```
+WP=replaceWP(Input, WP, 6962, c0, 6959, 6963,-2)
+WP=replaceWP(Input, WP, 6965, c0, 6962, 6980,-5)
+```
+
+6962 and 6963 are acted upon by 2 replaceWP functions, thus this is incorrect.
