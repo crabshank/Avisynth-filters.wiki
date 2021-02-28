@@ -28,9 +28,9 @@
 
 ### "approx"
 
-(Default) true - Uses an approxmation of pow() (~3.5x faster)
-        
-         false - Uses pow()
+true (Default) - Uses an approxmation of pow() (~3.5x faster)
+
+false - Uses pow()
 
 ### "sixtyFour"
 
