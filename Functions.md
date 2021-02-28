@@ -179,14 +179,19 @@ N.B. You should use [(De)focus.py](https://github.com/crabshank/Avisynth-filters
 ```
 global dbg=2
 global dbgv=0.015
+global mde=8
+global lin=false
+
+#Change the above as you like
+
 function replaceWP(clip clip, clip clipWP,int baseF, string WPs,int stF, int edF, int ed_offst){
 sbc=clip.trim(stF,edF)
-sbc=sbc.Manual_WP(mode=8, debug=dbg, debug_val=dbgv,linear=false, edits=WPs, ed_off=ed_offst, ed_base=baseF)
+sbc=sbc.Manual_WP(mode=mde, debug=dbg, debug_val=dbgv,linear=lin, edits=WPs, ed_off=ed_offst, ed_base=baseF)
 return clipWP.trim(0,stF-1)++sbc++clipWP.trim(edF+1,0)
 }
 ...
 
-WP=Input.Manual_WP(mode=8, debug=dbg, debug_val=dbgv,linear=false,edits=c0)
+WP=Input.Manual_WP(mode=mde, debug=dbg, debug_val=dbgv,linear=lin,edits=c0)
 WP=replaceWP(Input, WP, 6962, c0, 6962, 6963,-2)
 WP=replaceWP(Input, WP, 6965, c0, 6965, 6980,-5)
 ...
@@ -217,3 +222,56 @@ WP=replaceWP(Input, WP, 6962, c0, 6962, 6980,-5)
 ```
 
 6962 and 6963 are acted upon by 2 replaceWP functions, thus this is incorrect.
+
+### nineFrameWPOffsets
+
+```
+global mde=8
+global dbg=2
+global dbgv=0.015
+global lin=true
+
+#Change the above as you like
+
+function nineFrameWPOffsets(clip clip,int dir, int offst,string WPs){
+s=70
+base=-4+offst
+if (dir ==1){
+base=-2+offst
+}else if(dir==-1){
+base=-6-offst
+}
+a=clip.Manual_WP(mode=mde, debug=dbg, debug_val=dbgv,edits=WPs,linear=lin,ed_off=base).Subtitle(string(base),size=s)
+b=clip.Manual_WP(mode=mde, debug=dbg, debug_val=dbgv,edits=WPs,linear=lin,ed_off=base+1).Subtitle(string(base+1),size=s)
+c=clip.Manual_WP(mode=mde, debug=dbg, debug_val=dbgv,edits=WPs,linear=lin,ed_off=base+2).Subtitle(string(base+2),size=s)
+d=clip.Manual_WP(mode=mde, debug=dbg, debug_val=dbgv,edits=WPs,linear=lin,ed_off=base+3).Subtitle(string(base+3),size=s)
+e=clip.Manual_WP(mode=mde, debug=dbg, debug_val=dbgv,edits=WPs,linear=lin,ed_off=base+4).Subtitle(string(base+4),size=s)
+f=clip.Manual_WP(mode=mde, debug=dbg, debug_val=dbgv,edits=WPs,linear=lin,ed_off=base+5).Subtitle(string(base+5),size=s)
+g=clip.Manual_WP(mode=mde, debug=dbg, debug_val=dbgv,edits=WPs,linear=lin,ed_off=base+6).Subtitle(string(base+6),size=s)
+h=clip.Manual_WP(mode=mde, debug=dbg, debug_val=dbgv,edits=WPs,linear=lin,ed_off=base+7).Subtitle(string(base+7),size=s)
+i=clip.Manual_WP(mode=mde, debug=dbg, debug_val=dbgv,edits=WPs,linear=lin,ed_off=base+8).Subtitle(string(base+8),size=s)
+r1=StackHorizontal(a,StackHorizontal(b,c))
+r2=StackHorizontal(d,StackHorizontal(e,f))
+r3=StackHorizontal(g,StackHorizontal(h,i))
+return StackVertical(r1,StackVertical(r2,r3))
+}
+
+...
+nineFrameWPOffsets(Input,0,0,c0)
+```
+
+Arguments:
+
+clip - Unadjusted Input clip.
+
+dir - 
+
+-1 - Shows more frames with a negative offset
+
+1 - Shows more frames with a positive offset
+
+else - Balanced
+
+offst = Shift the frames shown by amount
+
+WPs - edits string of Manual_WP to use 
