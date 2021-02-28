@@ -123,4 +123,8 @@ N.N.N.B. The standard form in regex is:
 
 ### "ed_off":
 
-e.g. **ed_off=-1**: use the RGB values from the previous (current-1) {R,G,B,start,end}, from the edits' string.
+e.g. **ed_off=-1**: use the RGB values from the previous (current-1) {R,G,B,start,end}, from the edits string.
+
+### "ed_base":
+
+Use the white point that the edits braces specify for the frame number used as this argument.
