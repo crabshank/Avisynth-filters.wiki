@@ -212,8 +212,8 @@ ed_offst - e.g. -2 => use the brace before the previous one to the one specified
 N.B. Do not allow overlapping frame ranges, e.g.:
 
 ```
-WP=replaceWP(Input, WP, 6962, c0, 6959, 6963,-2)
-WP=replaceWP(Input, WP, 6965, c0, 6962, 6980,-5)
+WP=replaceWP(Input, WP, 6959, c0, 6959, 6963,-2)
+WP=replaceWP(Input, WP, 6962, c0, 6962, 6980,-5)
 ```
 
 6962 and 6963 are acted upon by 2 replaceWP functions, thus this is incorrect.
