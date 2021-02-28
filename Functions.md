@@ -262,16 +262,10 @@ nineFrameWPOffsets(Input,0,0,c0)
 
 Arguments:
 
-clip - Unadjusted Input clip.
+clip -> Unadjusted Input clip.
 
-dir - 
+dir -> -1 - Shows more frames with a negative offset; 1 - Shows more frames with a positive offset; else - Balanced.
 
--1 - Shows more frames with a negative offset
+offst -> Shift the frames shown by amount
 
-1 - Shows more frames with a positive offset
-
-else - Balanced
-
-offst = Shift the frames shown by amount
-
-WPs - edits string of Manual_WP to use 
+WPs -> edits string of Manual_WP to use 
