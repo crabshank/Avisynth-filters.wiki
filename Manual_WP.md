@@ -66,6 +66,8 @@ If there is no input 'edits' string, it will display the unadjusted input image.
 
 N.B. This was added to find an RGB triplet for a white point set in xy using the wrong mode.
 
+7 - Outputs a colour of a specific hue and specified value (1-debug_val) to represent a pixel's colour, as specified in the hue ranges used in "Colour isolate_avisynth.hlsl" (same as [Discrete_hues_avisynth.hlsl](https://github.com/crabshank/HLSL-Reshade-colour-remappers/blob/main/Discrete_hues_avisynth.hlsl))
+
 ### "sixtyFour"
 
 N.B. It's not necessary to set this argument, because the plugin will automatically detect if RGB64 is used.
