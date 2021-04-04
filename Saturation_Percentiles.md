@@ -2,7 +2,19 @@
 
 ### "perc":
 
+if below = true:
+
 Pixels with saturations <= this percentile will be displayed, and those with saturations > this percentile will be blacked out.
+
+if below = false:
+
+Pixels with saturations >= this percentile will be displayed, and those with saturations < this percentile will be blacked out.
+
+### "below":
+
+true (default)/false
+
+See "perc".
 
 ### "sixtyFour"
 
