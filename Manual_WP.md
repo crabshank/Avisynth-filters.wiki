@@ -42,7 +42,7 @@ Set R, G and B as valid integers (0-255/0-65535) and it will use the xy value re
 
 1 - pow(Saturation, debug_val)
 
-2 - Outputs all pixels >= debug_val (0-1), and blacks out all pixels < debug_val in saturation.
+2 - Outputs all pixels with saturation >= debug_val (0-1), and blacks out all pixels < debug_val in saturation.
 
 3 - Outputs, in black, all pixels that have had at least a (debug_val)% reduction in saturation.
 
