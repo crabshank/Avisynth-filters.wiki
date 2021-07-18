@@ -64,7 +64,7 @@ If there is no input 'edits' string, it will display the unadjusted input image.
 
 6 - Outputs the original input pixel colour if the adjusted pixel colour has a saturation <= debug_val.
 
-If "file" (and/or "log_id") is set, the filter will write the source RGB value that has had the largest saturation reduction after the filter has been applied, the value of that reduction (11 d.p.), and the frame number.
+If "file" (and/or "log_id") is set, the filter will write the source RGB value that has had the largest saturation reduction in the current frame after the filter has been applied, the value of that reduction (11 d.p.), and the frame number.
 
 N.B. This was added to find an RGB triplet for a white point set in xy using the wrong mode.
 
