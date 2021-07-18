@@ -64,6 +64,8 @@ If there is no input 'edits' string, it will display the unadjusted input image.
 
 6 - Outputs the original input pixel colour if the adjusted pixel colour has a saturation <= debug_val.
 
+If "file" (and/or "log_id") is set, the filter will write the source RGB value that has had the largest saturation reduction after the filter has been applied, the value of that reduction (11 d.p.), and the frame number.
+
 N.B. This was added to find an RGB triplet for a white point set in xy using the wrong mode.
 
 7 - Outputs a colour of a specific hue and specified value (1-debug_val) to represent a pixel's colour, as specified in the hue ranges used in "Colour isolate_avisynth.hlsl" (same as [Discrete_hues_avisynth.hlsl](https://github.com/crabshank/HLSL-Reshade-colour-remappers/blob/main/Discrete_hues_avisynth.hlsl))
@@ -84,7 +86,7 @@ Attempts to find the ideal pixel in the frame for the white point.
 
 ### "file":
 
-Enter the path to the file which you would like to write the debug data for auto_WP mode (e.g. "C:\vid_WP.txt").
+Enter the path to the file which you would like to write the debug data for auto_WP mode or debug=6 (e.g. "C:\vid_WP.txt").
 
 ### "log_id":
 
