@@ -234,7 +234,8 @@ global lin=true
 #Change the above as you like
 
 function nineFrameWPOffsets(clip clip,int dir, int offst,string WPs){
-s=70
+clip=clip.PointResize(round(clip.Width/3),round(clip.Height/3))
+s=21
 base=-4+offst
 if (dir ==1){
 base=-2+offst
