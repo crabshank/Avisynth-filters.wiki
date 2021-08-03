@@ -48,6 +48,8 @@ e.g.
 isolateColours(Input,307.5, 7.5)
 ```
 
+***
+
 ### Split-screen
 ```
 function split_screen(clip c1, clip c2, float pos, bool flip){
@@ -69,6 +71,9 @@ e.g.
 ```
 split_screen(Input,Input1,0.5,false)
 ```
+
+***
+
 ### Multiple frames:
 ```
 function framesAround(clip clip, int base){
@@ -129,6 +134,8 @@ out=Input.Scriptclip(SSS, After_Frame=True)
 out
 ```
 
+***
+
 ### Apply script to range of frames:
 ```
 function scriptclipRange(clip clip, int start, int end, string script){
@@ -143,6 +150,8 @@ s="""Subtitle("Hi")"""
 
 scriptclipRange(Input, 0, 500,  s)
 ```
+
+***
 
 ### Focus on specified frame
 
@@ -173,6 +182,8 @@ out
 ```
 
 N.B. You should use [(De)focus.py](https://github.com/crabshank/Avisynth-filters/tree/master/AvsPmod%20macros) and assign the macro(s) to keyboard shortcuts; then you can just press the key you assigned it to, and it will jump back to that frame in the full video or focus on the current frame.
+
+***
 
 ### replaceWP
 
@@ -222,6 +233,8 @@ WP=replaceWP(Input, WP, 6962, c0, 6962, 6980,-5)
 ```
 
 6962 and 6963 are acted upon by 2 replaceWP functions, thus this is incorrect.
+
+***
 
 ### nineFrameWPOffsets
 
