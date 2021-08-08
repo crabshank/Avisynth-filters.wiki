@@ -120,8 +120,6 @@ s="""
 
 N.B. All characters except: "{",", "-", "0-9", ".", "," and "}"; are removed from the input string.
 
-N.N.B. The maximum number of edits in one string is defined as "MAX_PATH" in Windows (260 usually).
-
 N.N.N.B. The standard form in regex is:
 ```/{\s*\-{0,1}\d{1,5}\s*,\s*\-{0,1}\d{1,5}\s*,\s*\-{0,1}\d{1,5}\s*,\s*\d+\s*,\s*\d+\s*,\s*\d+\.*\d*\s*,\s*\d+\.*\d*\s*}/g``` 
 
