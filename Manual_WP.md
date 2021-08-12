@@ -130,3 +130,7 @@ e.g. **ed_off=-1**: use the RGB values from the previous (current-1) {R,G,B,star
 ### "ed_base":
 
 Use the white point that the edits braces specify for the frame number used as this argument.
+
+### "edits2":
+
+Second edits string (that takes precendence over the first) to easily overwrite/correct white points for any range of frames, without having to change the edits string.
