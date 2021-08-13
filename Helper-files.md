@@ -8,7 +8,7 @@ Save the numbers to a file, then you can use "Macros > Import bookmarks from fil
 
 ### WP_edits fix.html
 
-Paste the braces from the 'edits' inputs string of Manual_WP and it should check for and fix errors in the frame timings.
+Paste the braces from the 'edits' inputs string of Manual_WP and it should check for and fix errors in the frame numbers.
 
 ### WP frames list gen.html
 
