@@ -134,3 +134,11 @@ Use the white point that the edits braces specify for the frame number used as t
 ### "edits2":
 
 Second edits string (that takes precendence over the first) to easily overwrite/correct white points for any range of frames, without having to change the edits string.
+
+N.B. You can use WP brace change generator.html (in 'Helper files') to generate a string based on shorthand notes, e.g.
+
+```415 425 +3``` OR ```415 +3 425``` (Use the white point in the braces 3 below the brace for frame 415)
+
+```415 425 +``` OR ```415 + 425``` (Add a new brace for frames 415 to 425)
+
+
