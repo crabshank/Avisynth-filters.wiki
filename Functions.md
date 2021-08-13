@@ -185,7 +185,7 @@ N.B. You should use [(De)focus.py](https://github.com/crabshank/Avisynth-filters
 
 ***
 
-### replaceWP (deprecated due to "edits2" in Manual_WP)
+### replaceWP (deprecated due to addition of "edits2" in Manual_WP)
 
 ```
 global dbg=2
