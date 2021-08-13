@@ -24,8 +24,9 @@ You can use WP brace change generator.html (in 'Helper files') to generate a str
 
 415 425 +3 OR 415 +3 425 (Use the white point in the braces 3 below the brace for frame 415)
 
-415 425 + OR 415 + 425 (Add a new brace for frames 415 to 425)
+415 425 + OR 415 + 425 (Add a new brace for frames 415 to 425) (N.B. new braces created will have an RGB value of 255, 0, 0 and thus will be completely blue-tinted).
 
 Choose the syntax used (do not mix syntaxes!) in the select menu and then paste your edits string into the second text box and it will generate new braces for edits2 in Manual_WP.
 
 Double-click anywhere to the right of the generated braces select all.
+
