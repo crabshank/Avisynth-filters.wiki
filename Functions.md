@@ -292,3 +292,74 @@ dir -> -1 - Shows more frames with a negative offset; 1 - Shows more frames with
 offst -> Shift the frames shown by amount
 
 WPs -> edits string of Manual_WP to use 
+
+### compareAreas
+
+```
+function compareAreas(clip raw, int lft, int rgt, int tp, int btm, clip filt, float mult, bool altRsz,bool subs){
+rw=raw.Width
+rh=raw.Height
+
+croppd=raw.Crop(lft,tp,rw-rgt,btm-rh)
+croppd_flt=filt.Crop(lft,tp,rw-rgt,btm-rh)
+
+n_rw=croppd.Width
+n_rh=croppd.Height
+
+nw_w=round(float(n_rw)*mult)
+nw_h=round(float(n_rh)*mult)
+
+if(subs==true){
+    s=10*mult
+    
+ if(mult!=1){
+    if(altRsz==true){
+    outp=StackHorizontal(raw.Spline36Resize(nw_w,nw_h).subtitle("Raw",size = s),filt.Spline36Resize(nw_w,nw_h).subtitle("Filtered",size = s))
+    }else{
+    outp=StackHorizontal(raw.PointResize(nw_w,nw_h).subtitle("Raw",size = s),filt.PointResize(nw_w,nw_h).subtitle("Filtered",size = s))
+    }
+ }else{
+     if(altRsz==true){
+    outp=StackHorizontal(raw.subtitle("Raw",size = s),filt.subtitle("Filtered",size = s))
+    }else{
+    outp=StackHorizontal(raw.subtitle("Raw",size = s),filt.subtitle("Filtered",size = s))
+    }
+ }
+}else{
+if(mult!=1){
+if(altRsz==true){
+    outp=StackHorizontal(raw.Spline36Resize(nw_w,nw_h),filt.Spline36Resize(nw_w,nw_h))
+    }else{
+    outp=StackHorizontal(raw.PointResize(nw_w,nw_h),filt.PointResize(nw_w,nw_h))
+    }
+}else{
+    outp=StackHorizontal(raw,filt)
+}
+}
+return outp
+}
+```
+
+```
+compareAreas(Input,0,Input.Width,0,Input.Height,Input_Filtered,1,false,true)
+```
+
+Arguments:
+
+raw -> Unadjusted Input clip.
+
+lft; rgt -> e.g. if lft=10 and rgt=50, crops the first 9 pixels from the left off the image and thus keeps pixels 10 to 50 (first pixels on the left is 0).
+
+tp; btm -> e.g. if tp=10 and btm=50, crops the first 9 pixels from the top off the image and thus keeps pixels 10 to 50 (first pixels on the top is 0).
+
+filt -> Filtered input clip
+
+mult -> After cropping, scale each cropped clip by this factor.
+
+altRsz -> 
+
+false (default): Scale the cropped clips with PointResize (if mult!=1)
+
+true: Scale the cropped clips with Spline36 (if mult!=1)
+
+subs -> display subtitles on both the raw and filtered cropped clips to indicates which is which (raw will always be on left and filtered on right anyway)
