@@ -1,4 +1,4 @@
-### Colour isolate (requires [this shader](https://github.com/crabshank/HLSL-Reshade-colour-remappers/blob/main/Colour%20isolate_avisynth.hlsl) and [this plugin](https://github.com/mysteryx93/AviSynthShader/releases/tag/v1.6.5))
+### Colour isolate (requires [this shader](https://github.com/crabshank/HLSL-Reshade-colour-remappers/blob/main/Colour%20isolate_avisynth.hlsl) and [this plugin](https://github.com/mysteryx93/AviSynthShader/releases))
 
 ```
 LoadPlugin("...\Shader-x64.dll")
