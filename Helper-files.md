@@ -30,3 +30,6 @@ Choose the syntax used (do not mix syntaxes!) in the select menu and if there ar
 
 Double-click anywhere to the right of the generated braces select all.
 
+### backup_style.dat
+
+My AvsPmod "fonts and colors", stored in "C:\Program Files\AvsPmod"
