@@ -52,7 +52,7 @@ Saturation decreased: Hues from 157.5° (min) to 240° (max) (Cyan -> Blue)
 
 Saturation increased: Hues from 307.5° (min) to 7.5° (max) (Magenta -> Orange)
 
-Value (HSV): 1-debug_val
+Value (HSV): From 0.3*(1-amp) to (1-amp)
 
 5 - Outputs, if there is an input 'edits' string:
 
