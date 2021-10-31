@@ -1,3 +1,7 @@
+# NOTE:
+
+For the accuracy of `approx=false`with many times the speed (using GPU processing), use [Linear_gamma_Avisynth.hlsl](https://github.com/crabshank/HLSL-Reshade-colour-remappers/blob/main/Linear_gamma_Avisynth.hlsl).
+
 **Arguments**
 
 ### "linear":
