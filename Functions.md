@@ -137,7 +137,7 @@ global w0=Input.Width
 global h0=Input.Height
 out=Input.Scriptclip(function[](clip c) {
 PointResize(framesAroundTop(current_frame),w0,h0) 
-}, After_Frame=True)
+}, After_Frame=False)
 out
 ```
 or
