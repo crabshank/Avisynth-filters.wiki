@@ -141,4 +141,8 @@ N.B. You can use WP brace change generator.html (in 'Helper files') to generate 
 
 ```415 425 +``` OR ```415 + 425``` (Add a new brace for frames 415 to 425)
 
+### "approxPow":
 
+Default = true
+
+Use an approximation of pow() (3.5x faster) instead of pow().
