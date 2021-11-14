@@ -33,3 +33,7 @@ Double-click anywhere to the right of the generated braces select all.
 ### backup_style.dat
 
 My AvsPmod "Fonts and colors", stored in "C:\Program Files\AvsPmod"
+
+### WP_brace_RGB_gamma_conv.html
+
+Run the RGB values in Manual_WP edits braces through a gamma transfer function.
