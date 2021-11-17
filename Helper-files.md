@@ -37,3 +37,7 @@ My AvsPmod "Fonts and colors", stored in "C:\Program Files\AvsPmod"
 ### WP_brace_RGB_gamma_conv.html
 
 Run the RGB values in Manual_WP edits braces through a gamma transfer function.
+
+N.B.
+
+Converting xy values like this is not possible.
