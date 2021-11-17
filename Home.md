@@ -1,7 +1,7 @@
 Welcome to the Avisynth-filters wiki!
 
 ***
-### NOTE:
+### NOTES:
 
 * The optimal way to use many of my filters (with GPU processing), is to use use [Linear_gamma_Avisynth.hlsl](https://github.com/crabshank/HLSL-Reshade-colour-remappers/blob/main/Linear_gamma_Avisynth.hlsl) to convert to video to linear RGB (if required), then use my filters with `linear=true` and then use the inverse transfer function to re-correct the gamma.
 
