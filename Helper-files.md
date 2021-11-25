@@ -26,9 +26,13 @@ You can use WP brace change generator.html (in 'Helper files') to generate a str
 
 `415 425 +` OR `415 + 425` (Add a new brace for frames 415 to 425) (N.B. new braces created will have an RGB value of 255, 0, 0 and thus will be completely blue-tinted).
 
+`415 +0 425` OR `415 425 +0` OR `415 -0 425` OR `415 425 -0`, will output a copy of the brace for frame 415.
+
 Choose the syntax used (do not mix syntaxes!) in the select menu and if there are no overlaps or discrepancy between the number of lines of changes processed and the number of lines of changes in the text (to which you will be alerted), then paste your edits string into the second text box and it will generate new braces for edits2 in Manual_WP.
 
 Double-click anywhere to the right of the generated braces select all.
+
+If you change text in the brace change textbox, add and then delete a new line in the braces textbox to ensure that the output updates.
 
 ### backup_style.dat
 
