@@ -8,7 +8,6 @@ Huge speedup in all filters!
 
 ***
 
-***
 ### NOTES:
 
 * It's important to use D93 modes where appropriate and available.
