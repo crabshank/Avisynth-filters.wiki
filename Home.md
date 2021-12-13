@@ -3,9 +3,13 @@ Welcome to the Avisynth-filters wiki!
 ***
 ### NOTES:
 
+UPDATE: 13/12/2021
+
+Huge speedup in all filters!
+
 * It's important to use D93 modes where appropriate and available.
 
-* The optimal way to use many of my filters (with GPU processing), is to use use [Linear_gamma_Avisynth.hlsl](https://github.com/crabshank/HLSL-Reshade-colour-remappers/blob/main/Linear_gamma_Avisynth.hlsl) to convert to video to linear RGB (if required), then use my filters with `linear=true` and then use the inverse transfer function to re-correct the gamma.
+* The optimal way to use many of my filters (with GPU processing), is to use use [Linear_gamma_Avisynth.hlsl](https://github.com/crabshank/HLSL-Reshade-colour-remappers/blob/main/Linear_gamma_Avisynth.hlsl) or C_Linear_Gamma_x64 to convert to video to linear RGB (if required), then use my filters with `linear=true` and then use the inverse transfer function to re-correct the gamma.
 
 * Adjusting `st_d` (saturation change) with `lin` (linear) (with my 'Global_delta' shaders) at 0 and 1 is a good way to tell if you should use linear settings for my plugins for your media.
 
