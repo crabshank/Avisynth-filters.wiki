@@ -4,7 +4,7 @@ Welcome to the Avisynth-filters wiki!
 
 UPDATE: 13/12/2021
 
-Huge speedup in all filters!
+Speedup in all filters!
 
 ***
 
