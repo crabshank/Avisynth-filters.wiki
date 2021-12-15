@@ -75,9 +75,9 @@ N.B. This was added to find an RGB triplet for a white point set in xy using the
 ```
 Defaults:
 
-if: params->debug=2 OR params->debug=4 OR params->debug=6 => 0.03
-if: params->debug=3 => 0.97;
-if: params->debug==7 => 0.37
+if: debug=2 OR debug=4 OR debug=6 => 0.03
+if: debug=3 => 0.97;
+if: debug=7 => 0.37
 ```
 
 ### "sixtyFour"
