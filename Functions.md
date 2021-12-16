@@ -103,8 +103,8 @@ return StackVertical(a,StackVertical(b,StackVertical(c,StackVertical(d,e))))
 
 ```
 function twoXh_framesAroundTop(clip clip, int base){
-s=130
-w=round(s*0.3)
+s=270
+w=round(s*0.19)
 a=StackHorizontal(clip.trim(base-9,base-9).Subtitle(String(base-9),size = s,font_width=w),StackHorizontal(clip.trim(base-8,base-8).Subtitle(String(base-8),size = s,font_width=w),StackHorizontal(clip.trim(base-7,base-7).Subtitle(String(base-7),size = s,font_width=w),StackHorizontal(clip.trim(base-6,base-6).Subtitle(String(base-6),size = s,font_width=w),clip.trim(base-5,base-5).Subtitle(String(base-5),size = s,font_width=w)))))
 b=StackHorizontal(clip.trim(base-4,base-4).Subtitle(String(base-4),size = s,font_width=w),StackHorizontal(clip.trim(base-3,base-3).Subtitle(String(base-3),size = s,font_width=w),StackHorizontal(clip.trim(base-2,base-2).Subtitle(String(base-2),size = s,font_width=w),StackHorizontal(clip.trim(base-1,base-1).Subtitle(String(base-1),size = s,font_width=w),clip.trim(base,base).Subtitle(String(base),text_color=color_lime,size = s,font_width=w)))))
 c=StackHorizontal(clip.trim(base+1,base+1).Subtitle(String(base+1),size = s,font_width=w),StackHorizontal(clip.trim(base+2,base+2).Subtitle(String(base+2),size = s,font_width=w),StackHorizontal(clip.trim(base+3,base+3).Subtitle(String(base+3),size = s,font_width=w),StackHorizontal(clip.trim(base+4,base+4).Subtitle(String(base+4),size = s,font_width=w),clip.trim(base+5,base+5).Subtitle(String(base+5),size = s,font_width=w)))))
