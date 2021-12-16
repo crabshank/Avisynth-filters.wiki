@@ -9,24 +9,24 @@ To set:
 
 **Arguments**
 
-###"surr"
+### "surr"
 
 Number of pixels surrounding the current pixel, in all directions, to consider.
 
 Default=3
 
-###"var"
+### "var"
 
 If the variance of the values of current and surrounding pixels `< var`, consider the current pixel for smoothing
 
 Default=0.01
 
-###"smooth"
+### "smooth"
 If the pixel is considered for smoothing, if the difference between the mean of the values of the current and surrounding pixels and the original pixel value is `<= smooth`, then smooth the current pixel.
 
 Default=0.2 (0 to 1)
 
-###"debug"
+### "debug"
 
 If the pixel would be smoothed, turn it green, otherwise output the original pixel colour.
 
