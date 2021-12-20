@@ -10,7 +10,7 @@ Speedup in all filters!
 
 ### NOTES:
 
-* Most filters here (ones with 'mode' arguments) rely on you knowing the primaries (e.g. Rec601/709, sRGB etc.) of the source; if you do not know the primaries you can use the ['xy primaries' hlsl shader](https://github.com/crabshank/HLSL-Reshade-colour-remappers/blob/main/xy%20Primaries.hlsl) to adjust them to whatever looks right (even better if you have colour bars or some reference) or just guess based on which mode yields the best results when filter are applied, or an educated guess e.g.:
+* Most filters here (ones with 'mode' arguments) rely on you knowing the primaries (e.g. Rec601/709, sRGB etc.) of the source; if you do not know the primaries you can use the ['xy primaries_Avisynth' hlsl shader](https://github.com/crabshank/HLSL-Reshade-colour-remappers/blob/main/xy%20Primaries_Avisynth.hlsl) to adjust them to whatever looks right (even better if you have colour bars or some reference) or just guess based on which mode yields the best results when filter are applied, or an educated guess e.g.:
 
 > * Standard definition British/French media -> Rec. 601 PAL
 > * Standard definition Japanese media -> Rec. 601 D93
