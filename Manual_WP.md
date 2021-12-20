@@ -128,10 +128,14 @@ s="""
 
 = trim(start, end).Manual_WP(R=R, G=G, B=B, x=x, y=y, ..., edits=s)
 
-N.B. All characters except: "{",", "-", "0-9", ".", "," and "}"; are removed from the input string.
+N.B.:
 
-N.N.N.B. The standard form in regex is:
+* All characters except: "{",", "-", "0-9", ".", "," and "}"; are removed from the input string.
+
+* The standard form in regex is:
 ```/{\s*\-{0,1}\d{1,5}\s*,\s*\-{0,1}\d{1,5}\s*,\s*\-{0,1}\d{1,5}\s*,\s*\d+\s*,\s*\d+\s*,\s*\d+\.*\d*\s*,\s*\d+\.*\d*\s*}/g``` 
+
+* If there is no brace in the edits string for a frame, it will now leave the frame unchanged.
 
 ### "ed_off":
 
