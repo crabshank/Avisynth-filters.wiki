@@ -160,9 +160,3 @@ N.B. You can use WP brace change generator.html (in 'Helper files') to generate 
 Default = true
 
 Use an approximation of pow() (3.5x faster) instead of pow().
-
-### "abb":
-
-Default = false
-
-Apply auto black balance after white point shift.
