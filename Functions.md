@@ -1,3 +1,35 @@
+### blackBal_Range (requires [this shader](https://github.com/crabshank/HLSL-Reshade-colour-remappers/blob/main/Colour%20isolate_avisynth.hlsl) and [this plugin](https://github.com/mysteryx93/AviSynthShader/releases))
+global lin=true
+global mde=3
+```
+function blackBal_Range(clip clip, float x,float y,int R,int G,int B,bool useRGB,int start, int end, bool lin, int mode){
+global blackBal_Range_clip=clip
+global blackBal_Range_x=x
+global blackBal_Range_y=y
+global blackBal_Range_R=R
+global blackBal_Range_G=G
+global blackBal_Range_B=B
+global blackBal_Range_start=start
+global blackBal_Range_end=end
+global blackBal_Range_lin=(lin==true)?1:0
+global blackBal_Range_useRGB=(useRGB==true)?1:0
+global blackBal_Range_mode=mode
+script="""
+blackBal_Range_clip.Shader("Black Balance Avisynth.hlsl",Param2=string(blackBal_Range_x)+","+string(blackBal_Range_y)+"f",Param3=string(blackBal_Range_R)+","+string(blackBal_Range_G)+","+string(blackBal_Range_B)+"f",Param4=string(blackBal_Range_useRGB)+","+string(blackBal_Range_mode)+",[<"debug", 0, 2, 0>],[<"debugVal", 0, 1, 0.015>]f",Param5="[<"x1", 0,1, 0.312727>],[<"y1", 0, 1,0.329023>],[<"convertToThisWP", 0, 1,0>],"+string(blackBal_Range_lin)+"f")
+ExecuteShader(last,blackBal_Range_clip)
+"""
+blackBal_Range_clip
+s="""if((current_frame>="""+string(start)+""")&&((current_frame<="""+string(end)+"""))||"""+string(end)+"""==0){"""+script+"""}"""
+return Scriptclip(s)
+}
+```
+
+e.g.:
+
+```
+blackBal_Range(WP_out, 0.223,0.22,255,255,255,false,34148,34210,lin,mde)
+```
+
 ### Colour isolate (requires [this shader](https://github.com/crabshank/HLSL-Reshade-colour-remappers/blob/main/Colour%20isolate_avisynth.hlsl) and [this plugin](https://github.com/mysteryx93/AviSynthShader/releases))
 
 ```
