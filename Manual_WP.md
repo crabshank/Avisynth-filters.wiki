@@ -1,8 +1,12 @@
-N.B. For speed use "White Point Avisynth.hlsl" (https://github.com/crabshank/HLSL-Reshade-colour-remappers/blob/master/White%20Point%20Avisynth.hlsl) with https://github.com/mysteryx93/AviSynthShader instead.
+### N.B.
 
-N.N.B To easily get RGB values to use as arguments for this function I use [this colour picker .exe](https://github.com/crabshank/HLSL-Reshade-colour-remappers/blob/main/Colour%20picker%20cmd.exe), or you can compile it from [source](https://github.com/crabshank/HLSL-Reshade-colour-remappers/blob/main/colour_picker_cmd.cpp).
+* For speed use "White Point Avisynth.hlsl" (https://github.com/crabshank/HLSL-Reshade-colour-remappers/blob/master/White%20Point%20Avisynth.hlsl) with https://github.com/mysteryx93/AviSynthShader instead.
+
+* To easily get RGB values to use as arguments for this function I use: [this colour_picker.exe](https://github.com/crabshank/HLSL-Reshade-colour-remappers/blob/main/colour_picker.exe), or you can compile it from [source](https://github.com/crabshank/HLSL-Reshade-colour-remappers/blob/main/colour_picker_cmd.cpp); and the "2D" Reshade functions with OBS.
 
 Change the white point of the frame. All the dependencies required to compile this can be found in C_Auto_Gamma_x64.
+
+***
 
 Arguments:
 
@@ -61,6 +65,8 @@ If the range containing the current frame uses an RGB value, it will display tha
 If the range containing the current frame uses an xy coordinate, it will display (x or y)*(255 or 65535) on the left and right of the screen respectively.
 
 If there is no input 'edits' string, it will display the unadjusted input image.
+
+This will ignore the "bb" string.
 
 6 - Outputs the original input pixel colour if the adjusted pixel colour has a saturation <= debug_val.
 
