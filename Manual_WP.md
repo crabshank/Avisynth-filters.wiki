@@ -6,7 +6,7 @@ Change the white point of the frame. All the dependencies required to compile th
 
 Arguments:
 
-"R"/"G"/"B":
+### "R"/"G"/"B":
 
 Set R, G and B as valid integers (0-255/0-65535) and it will use the xy value required to turn this specifed RGB colour grey, even if x and y are specified as well (so it takes precedence).
 
@@ -160,3 +160,9 @@ N.B. You can use WP brace change generator.html (in 'Helper files') to generate 
 Default = true
 
 Use an approximation of pow() (3.5x faster) instead of pow().
+
+### "bb"
+
+Takes an edits string (same as edits(2)) to black balance.
+
+N.B. this is an implementation of my 'black balance' HLSL code.
