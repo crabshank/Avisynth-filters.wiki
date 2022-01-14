@@ -76,12 +76,14 @@ N.B. This was added to find an RGB triplet for a white point set in xy using the
 
 7 - Outputs a colour of a specific hue and specified value (1-debug_val) to represent a pixel's colour, as specified in the hue ranges used in "Colour isolate_avisynth.hlsl" (same as [Discrete_hues_avisynth.hlsl](https://github.com/crabshank/HLSL-Reshade-colour-remappers/blob/main/Discrete_hues_avisynth.hlsl))
 
+8 - Same as 2, but outputs all pixels < debug_val in saturation in mid-grey instead of black.
+
 ### "debug_val":
 
 ```
 Defaults:
 
-if: debug=2 OR debug=4 OR debug=6 => 0.03
+if: debug=2 OR debug=4 OR debug=6 OR debug=8 => 0.03
 if: debug=3 => 0.97;
 if: debug=7 => 0.37
 ```
@@ -172,3 +174,11 @@ Use an approximation of pow() (3.5x faster) instead of pow().
 Takes an edits string (same as edits(2)) to apply a white point (for blacks) to the source frame, then blends with the white point to black balance the image.
 
 N.B. this is an implementation of my 'black balance' HLSL code.
+
+### "bb_off":
+
+e.g. **bb_off=-1**: use the RGB values from the previous (current-1) {R,G,B,start,end}, from the bb string.
+
+### "bb_base":
+
+Use the black balance point that the edits braces specify for the frame number used as this argument.
