@@ -312,6 +312,69 @@ offst -> Shift the frames shown by amount
 
 WPs -> edits string of Manual_WP to use 
 
+***
+
+### nineFrameBBOffsets
+
+```
+global mde=8
+global dbg=8
+global dbgv=0.1
+global lin=true
+
+#Change the above as you like
+
+function nineFrameBBOffsets(clip clip,int dir, int offst,string WPs, string WPs2, string bbs){
+clip=clip.PointResize(round(clip.Width/3),round(clip.Height/3))
+s=21
+base=-4+offst
+if (dir ==1){
+base=-2+offst
+}else if(dir==-1){
+base=-6-offst
+}
+base_s0=(base>0)?"+"+string(base):string(base)
+base_s1=(base+1>0)?"+"+string(base+1):string(base+1)
+base_s2=(base+2>0)?"+"+string(base+2):string(base+2)
+base_s3=(base+3>0)?"+"+string(base+3):string(base+3)
+base_s4=(base+4>0)?"+"+string(base+4):string(base+4)
+base_s5=(base+5>0)?"+"+string(base+5):string(base+5)
+base_s6=(base+6>0)?"+"+string(base+6):string(base+6)
+base_s7=(base+7>0)?"+"+string(base+7):string(base+7)
+base_s8=(base+8>0)?"+"+string(base+8):string(base+8)
+a=clip.Manual_WP(mode=mde, debug=dbg, debug_val=dbgv,edits=WPs,edits2=WPs2,bb= bbs,linear=lin,bb_off=base).Subtitle(string(base),size=s)
+b=clip.Manual_WP(mode=mde, debug=dbg, debug_val=dbgv,edits=WPs,edits2=WPs2,bb= bbs,linear=lin,bb_off=base+1).Subtitle(string(base_s1),size=s)
+c=clip.Manual_WP(mode=mde, debug=dbg, debug_val=dbgv,edits=WPs,edits2=WPs2,bb= bbs,linear=lin,bb_off=base+2).Subtitle(string(base_s2),size=s)
+d=clip.Manual_WP(mode=mde, debug=dbg, debug_val=dbgv,edits=WPs,edits2=WPs2,bb= bbs,linear=lin,bb_off=base+3).Subtitle(string(base_s3),size=s)
+e=clip.Manual_WP(mode=mde, debug=dbg, debug_val=dbgv,edits=WPs,edits2=WPs2,bb= bbs,linear=lin,bb_off=base+4).Subtitle(string(base_s4),size=s)
+f=clip.Manual_WP(mode=mde, debug=dbg, debug_val=dbgv,edits=WPs,edits2=WPs2,bb= bbs,linear=lin,bb_off=base+5).Subtitle(string(base_s5),size=s)
+g=clip.Manual_WP(mode=mde, debug=dbg, debug_val=dbgv,edits=WPs,edits2=WPs2,bb= bbs,linear=lin,bb_off=base+6).Subtitle(string(base_s6),size=s)
+h=clip.Manual_WP(mode=mde, debug=dbg, debug_val=dbgv,edits=WPs,edits2=WPs2,bb= bbs,linear=lin,bb_off=base+7).Subtitle(string(base_s7),size=s)
+i=clip.Manual_WP(mode=mde, debug=dbg, debug_val=dbgv,edits=WPs,edits2=WPs2,bb= bbs,linear=lin,bb_off=base+8).Subtitle(string(base_s8),size=s)
+r1=StackHorizontal(a,StackHorizontal(b,c))
+r2=StackHorizontal(d,StackHorizontal(e,f))
+r3=StackHorizontal(g,StackHorizontal(h,i))
+return StackVertical(r1,StackVertical(r2,r3))
+}   
+
+...
+nineFrameBBOffsets(Input,0,0,c0, c2, bbs)
+```
+
+clip -> Unadjusted Input clip.
+
+dir -> -1 - Shows more frames with a negative offset; 1 - Shows more frames with a positive offset; else - Balanced.
+
+offst -> Shift the frames shown by amount
+
+WPs -> edits string of Manual_WP to use 
+
+WPs2 -> edits2 string of Manual_WP to use 
+
+bbs -> bb string of Manual_WP to use 
+
+***
+
 ### compareAreas
 
 ```
