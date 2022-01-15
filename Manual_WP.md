@@ -175,6 +175,10 @@ Takes an edits string (same as edits(2)) to apply a white point (for blacks) to 
 
 N.B. this is an implementation of my 'black balance' HLSL code.
 
+### "bb2"
+
+Same as edits2, but for bb.
+
 ### "bb_off":
 
 e.g. **bb_off=-1**: use the RGB values from the previous (current-1) {R,G,B,start,end}, from the bb string.
