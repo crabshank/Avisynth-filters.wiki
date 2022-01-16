@@ -62,6 +62,10 @@ Number of decimal places of accuracy to use in calculation
 
 10 - linear RGB -> Hybrid Log-Gamma
 
+11 - gamma=2.4 -> linear RGB
+
+12 - linear RGB -> gamma=2.4
+
 ### "crush":
 
 0 (default) - Take gamma-adjusted colour if lighter than the input.
