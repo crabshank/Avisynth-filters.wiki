@@ -1,14 +1,14 @@
 **Arguments**
 
-"a" & "b":
+### "a" & "b":
 
 Upper and lower bounds of gamma values to search between (lower => brighter)
 
-"tolerance":
+### "tolerance":
 
 Number of decimal places of accuracy to use in calculation
 
-"mode":
+### "mode":
 
 0 (Default) - sRGB
 
@@ -34,7 +34,7 @@ Number of decimal places of accuracy to use in calculation
 
 11 - Rec. 2100/2020 Hybrid Log-Gamma
 
-"linear":
+### "linear":
 
 0 (default) - uses raw input RGB.
 
@@ -58,7 +58,7 @@ Number of decimal places of accuracy to use in calculation
 
 10 - linear RGB -> Hybrid Log-Gamma
 
-"crush":
+### "crush":
 
 0 (default) - Take gamma-adjusted colour if lighter than the input.
 
@@ -66,7 +66,7 @@ Number of decimal places of accuracy to use in calculation
 
 2 - Take all gamma-adjusted colours.
 
-"sixtyFour"
+### "sixtyFour"
 
 N.B. It's not necessary to set this argument, because the plugin will automatically detect if RGB64 is used.
 
