@@ -173,8 +173,6 @@ Use an approximation of pow() (3.5x faster) instead of pow().
 
 Takes an edits string (same as edits(2)) to apply a white point (for blacks) to the source frame, then blends with the white point to black balance the image.
 
-N.B. this is an implementation of my 'black balance' HLSL code.
-
 ### "bb2"
 
 Same as edits2, but for bb.
