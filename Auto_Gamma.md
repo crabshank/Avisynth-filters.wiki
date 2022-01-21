@@ -1,16 +1,12 @@
 **Arguments**
 
-### "a" & "b":
+### "a":
 
-Upper and lower bounds of gamma values to search between (lower => brighter)
+High gamma value (Low gamma value is set based on this and the frame itself)
 
 ### "l" & "h":
 
 Scale the extreme values in the frame from 0/1 up/down to l/h
-
-### "tolerance":
-
-Number of decimal places of accuracy to use in calculation
 
 ### "mode":
 
