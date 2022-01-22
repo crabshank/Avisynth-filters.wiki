@@ -78,14 +78,26 @@ N.B. This was added to find an RGB triplet for a white point set in xy using the
 
 8 - Same as 2, but outputs all pixels < debug_val in saturation in mid-grey instead of black.
 
+9 - Outputs all pixels < debug_val2 in saturation in mid-grey, and all pixels < debug_val in saturation in black.
+
 ### "debug_val":
 
 ```
 Defaults:
 
-if: debug=2 OR debug=4 OR debug=6 OR debug=8 => 0.03
+if: debug=2 OR debug=4 OR debug=6 OR debug=8 OR debug=9 => 0.03
 if: debug=3 => 0.97;
 if: debug=7 => 0.37
+```
+
+### "debug_val2":
+
+N.B. Only has any effect when `debug = 9`
+
+```
+Defaults:
+
+if debug=9 => 0.17
 ```
 
 ### "sixtyFour"
