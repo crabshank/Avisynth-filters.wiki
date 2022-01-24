@@ -24,6 +24,18 @@ e.g. If you have media with colour bars (or some other reference for pure RGB), 
 
 * Adjusting `st_d` (saturation change) with `lin` (linear) (with my 'Global_delta' HLSL shaders) at 0 and 1 is a good way to tell if you should use linear settings for my plugins for your media.
 
+***
+
 * Rec. 601 D93 and Rec. 601 NTSC have the same primaries.
 
 * DCI-P3 [(D60/ACES)] and Display P3 have the same primaries.
+
+Thus, if you have used 'White Point' to convert the below colour spaces to D65, for all shaders afterwards use the space after `->` below:
+
+* **Linear** DCI-P3 [(D60/ACES)] -> **Linear** Display P3 (The transfer functions are different)
+
+* Rec. 601 D93 -> Rec. 601 NTSC
+
+* Rec. 709 D93 -> Rec 709
+
+N.B. I will add a mode for Original NTSC primaries with D65 white point.
