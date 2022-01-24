@@ -25,3 +25,5 @@ e.g. If you have media with colour bars (or some other reference for pure RGB), 
 * Adjusting `st_d` (saturation change) with `lin` (linear) (with my 'Global_delta' HLSL shaders) at 0 and 1 is a good way to tell if you should use linear settings for my plugins for your media.
 
 * Rec. 601 D93 and Rec. 601 NTSC have the same primaries.
+
+* DCI-P3 [(D60/ACES)] and Display P3 have the same primaries.
