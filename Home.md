@@ -38,4 +38,4 @@ Thus, if you have used 'White Point' to convert the below colour spaces to D65, 
 
 * Rec. 709 D93 -> Rec 709
 
-N.B. I will add a mode for Original NTSC primaries with D65 white point.
+* Original NTSC -> Original NTSC D65
