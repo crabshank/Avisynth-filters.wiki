@@ -34,6 +34,8 @@ Scale the extreme values in the frame from 0/1 up/down to l/h
 
 11 - Rec. 2100/2020 Hybrid Log-Gamma
 
+12 - Original NTSC D65
+
 ### "linear":
 
 0 (default) - uses raw input RGB.
