@@ -40,6 +40,8 @@ Set R, G and B as valid integers (0-255/0-65535) and it will use the xy value re
 
 11 - Rec. 2100/2020 Hybrid Log-Gamma
 
+12 - Original NTSC D65
+
 ### "debug":
 
 0 - Off
