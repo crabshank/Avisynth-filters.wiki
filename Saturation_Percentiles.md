@@ -4,12 +4,31 @@
 
 if below = true:
 
-Pixels with saturations <= this percentile will be displayed, and those with saturations > this percentile will be blacked out.
+Pixels with metrics (see "out") <= this percentile will be displayed, and those with metrics (see "out") > this percentile will turn the colour specified by "col".
 
 if below = false:
 
-Pixels with saturations >= this percentile will be displayed, and those with saturations < this percentile will be blacked out.
+Pixels with metrics (see "out") >= this percentile will be displayed, and those with metrics (see "out") < this percentile will turn the colour specified by "col".
 
+### "out":
+
+Metric to use:
+```
+0 (default): Saturation
+
+          1: Chroma
+
+          2: min(chroma, saturation)
+```
+
+### "col":
+```
+0 (default): Black
+
+          1: Mid-grey
+
+          2: White
+```
 ### "below":
 
 true (default)/false
