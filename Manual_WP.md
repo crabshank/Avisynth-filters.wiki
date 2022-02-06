@@ -122,7 +122,10 @@ Enter the path to the file which you would like to write the debug data for auto
 
 ### "log_id":
 
-On each line of the debug file will be written: "**log_id**: **R**, **G**, **B** - **Frame number**". N.B. the RGB values are the input to the plugin.
+On each line of the debug file will be written: 
+```**log_id** - **Frame number**:
+**R**, **G**, **B**```
+ N.B. the RGB values are the input to the plugin.
 
 ### "overwrite":
 
