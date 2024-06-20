@@ -1,6 +1,6 @@
 ### Iframe list gen.html
 
-Choose a parsed .d2v file from DGIndex (Tools > Parse D2V), and thepage will generate a list of I-frames.
+Choose a parsed .d2v file from DGIndex (Tools > Parse D2V), and the page will generate a list of I-frames.
 
 Double-click anywhere to the right of the numbers to select all.
 
